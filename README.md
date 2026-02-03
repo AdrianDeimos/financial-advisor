@@ -4,31 +4,31 @@ A comprehensive AI-powered financial planning application with investment simula
 
 ## Features
 
-### 📊 Dashboard
+### Dashboard
 - Financial health score
 - Spending analysis with recommendations
 - Debt analysis with payoff priority
 - Income vs expenses tracking
 
-### 📈 Investment Simulator
+### Investment Simulator
 - Monte Carlo simulations for investment projections
 - Multiple risk tolerance strategies (Conservative, Moderate, Aggressive)
 - Visual projections with confidence intervals
 - Goal probability calculator
 
-### 🏖️ Retirement Planner
+### Retirement Planner
 - Retirement savings projections
 - FIRE (Financial Independence, Retire Early) calculator
 - Social Security integration
 - Years until retirement countdown
 
-### 💰 Tax Optimizer
+### Tax Optimizer
 - Federal and state tax calculations
 - Tax bracket visualization
 - Personalized optimization recommendations
 - 401(k), IRA, and HSA contribution strategies
 
-### 📁 Portfolio Management
+### Portfolio Management
 - Holdings tracking with real-time performance
 - Asset allocation visualization
 - Rebalancing suggestions
